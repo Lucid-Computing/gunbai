@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Gunbai: a prediction market designed to settle only on a verified proof of an LLM judge's verdict"
+abstract: "Specification and scaffold for a testnet proof of concept. The market is designed to settle only when a proof shows that a pinned model gave a verdict on a committed evidence bundle, using FlashProve for the inference, ZisK for the Ethereum proof and the ERC-8551 interface."
+type: software
+authors:
+  - name: "Lucid Computing"
+    website: "https://lucidcomputing.ai"
+  - alias: "AbdelStark"
+    affiliation: "Lucid Computing"
+repository-code: "https://github.com/Lucid-Computing/gunbai"
+license: Apache-2.0
+keywords:
+  - ai-verification
+  - verifiable-inference
+  - zero-knowledge-proofs
+  - ethereum
+  - prediction-market
+  - zisk
+  - flashprove

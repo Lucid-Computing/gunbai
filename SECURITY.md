@@ -4,7 +4,7 @@ This is a testnet proof of concept. It has not been audited. Do not use it with 
 
 ## Report a vulnerability
 
-While the repository is private, tell a maintainer directly, not in an issue that others in the repository can read. Before it becomes public, a maintainer enables GitHub's private vulnerability reporting and updates this page.
+Use [GitHub's private reporting form](https://github.com/Lucid-Computing/gunbai/security/advisories/new). Do not put details in an issue or a pull request. If the form is not available, open an issue that asks for a private contact and says nothing about the flaw.
 
 If the flaw is in FlashProve, ZisK or the ERC-8551 reference code, report it to that project first.
 
