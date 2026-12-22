@@ -10,7 +10,9 @@ Not started in this repository. The ZisK track reports that FlashProve's `cp_ver
 | `host/` | Input packing, emulator runs, proving |
 | `../../contracts/src/ZiskBackend.sol` | The `IProofBackend` adapter |
 
-Run the same pinned FlashProve commit as [SP1](../sp1/README.md): a comparison between two versions of the inner verifier means nothing.
+Pin FlashProve at `9e2bdd8ff5bf9c62f18263d7dac189b0400b260c`, the commit [Sekisho](https://github.com/Lucid-Computing/sekisho/tree/main/wrapper) uses, so its proofs and configuration files work as test inputs.
+
+Keep the attribution when code moves here: Sekisho's `wrapper/NOTICE` names the files it derived from other projects.
 
 ## Facts the adapter depends on
 

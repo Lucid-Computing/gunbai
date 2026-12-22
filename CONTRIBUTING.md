@@ -8,7 +8,7 @@ Install [Foundry](https://getfoundry.sh) v1.10.1 (`foundryup --install v1.10.1`)
 make check
 ```
 
-A zkVM toolchain is needed only to work on that zkVM's guest: see [prover/sp1](prover/sp1/README.md) and [prover/zisk](prover/zisk/README.md).
+The ZisK toolchain is needed only to work on the guest: see [prover/zisk](prover/zisk/README.md).
 
 ## Make a change
 
@@ -16,7 +16,7 @@ A zkVM toolchain is needed only to work on that zkVM's guest: see [prover/sp1](p
 2. Branch from `main`. Keep to one topic.
 3. Add the test. A new binding needs a negative control; a bug fix needs a test that failed before it.
 4. Run `make check`.
-5. Open a pull request and fill in the template. One approval merges it; a change to `docs/SPEC.md`, `fixtures/` or `prover/claim/` needs one from each backend.
+5. Open a pull request and fill in the template. One approval merges it; a change to `docs/SPEC.md`, `fixtures/` or `prover/claim/` needs one from each track.
 
 [AGENTS.md](AGENTS.md) holds the full rules. They apply to people as well as to agents.
 

@@ -1,6 +1,5 @@
-//! The ERC-8551 claim of a market verdict (docs/SPEC.md § 2). Every guest computes its public value with this
-//! crate, so SP1 and ZisK cannot disagree on a digest. `fixtures/claim-vector.json` ties it to the Solidity
-//! library and to the app.
+//! The ERC-8551 claim of a market verdict (docs/SPEC.md § 2). The guest computes its public value with this
+//! crate. `fixtures/claim-vector.json` ties it to the Solidity library and to the app.
 #![no_std]
 
 use tiny_keccak::{Hasher, Keccak};

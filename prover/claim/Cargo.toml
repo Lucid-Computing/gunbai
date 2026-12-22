@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
 publish = false
-description = "The ERC-8551 claim digest of a market verdict, shared by every guest"
+description = "The ERC-8551 claim digest of a market verdict, shared by the guest and its host"
 
 [dependencies]
 tiny-keccak = { version = "2", features = ["keccak"] }
