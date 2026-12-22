@@ -1,5 +1,5 @@
-# Host-side workspace. Guests build with their zkVM's own toolchain, so sp1/ and zisk/ are not members.
+# Host-side workspace. The guest builds with ZisK's own toolchain, so zisk/ is not a member.
 [workspace]
 resolver = "3"
 members = ["claim"]
-exclude = ["sp1", "zisk"]
+exclude = ["zisk"]

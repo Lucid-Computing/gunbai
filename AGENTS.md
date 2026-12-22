@@ -4,7 +4,7 @@ Instructions for coding agents and new contributors. People: read [README.md](RE
 
 ## What this is
 
-A testnet proof of concept: a prediction market that settles only on a verified proof that a pinned model gave a verdict on a committed evidence bundle. SP1 and ZisK are two proving backends behind the same ERC-8551 interface. Several organisations work here, so everything in this repository is read by people outside yours.
+Gunbai is a testnet proof of concept: a prediction market that settles only on a verified proof that a pinned model gave a verdict on a committed evidence bundle. ZisK wraps that proof for Ethereum, behind the ERC-8551 interface. It is the only zkVM in scope. Several organisations work here, so everything in this repository is read by people outside yours.
 
 ## Sources of truth
 
@@ -56,13 +56,13 @@ In [`.agents/skills/`](.agents/skills/); Claude Code reads them through `.claude
 | Skill | Use it to |
 | --- | --- |
 | `change-claim` | Change anything that enters the claim digest |
-| `add-backend` | Build or upgrade a proving backend: guest, adapter, verifier, tests |
+| `zisk-backend` | Build or upgrade the ZisK backend: guest, adapter, verifier, tests |
 | `record-measurement` | Add or quote a number |
 
 ## Working practice
 
 - Branch from `main`, one topic per pull request, small enough to review in one sitting. Squash merge.
-- Stay in your track (`prover/zisk/`, `prover/sp1/`, `contracts/`, `app/`). The shared surface is `docs/SPEC.md`, `fixtures/` and `prover/claim/`: a change there needs a reviewer from each backend.
+- Stay in your track (`prover/zisk/`, `contracts/`, `app/`). The shared surface is `docs/SPEC.md`, `fixtures/` and `prover/claim/`: a change there needs a reviewer from each track.
 - Pin dependencies to a commit or an exact version. A new dependency needs a reason in the pull request.
 - Say in the pull request what an agent wrote and what a person checked.
 - Commits: imperative subject under 72 characters, body says why.

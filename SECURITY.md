@@ -6,7 +6,7 @@ This is a testnet proof of concept. It has not been audited. Do not use it with 
 
 While the repository is private, tell a maintainer directly, not in an issue that others in the repository can read. Before it becomes public, a maintainer enables GitHub's private vulnerability reporting and updates this page.
 
-If the flaw is in FlashProve, SP1, ZisK or the ERC-8551 reference code, report it to that project first.
+If the flaw is in FlashProve, ZisK or the ERC-8551 reference code, report it to that project first.
 
 ## What counts
 

@@ -1,18 +1,18 @@
 ---
-name: add-backend
-description: Build, port or upgrade a proving backend behind ERC-8551 - the zkVM guest that runs the FlashProve verifier, the IProofBackend adapter, the pinned verifier contract and its tests. Use for work in prover/sp1 or prover/zisk, for a ZisK or SP1 version bump, for a new on-chain verifier or program key, or when a wrapped proof does not verify on chain.
+name: zisk-backend
+description: Build, port or upgrade the ZisK backend behind ERC-8551 - the guest that runs the FlashProve verifier, the IProofBackend adapter, the pinned verifier contract and its tests. Use for work in prover/zisk, for a ZisK version bump, for a new on-chain verifier or program key, or when a wrapped proof does not verify on chain.
 ---
 
-# Add or upgrade a backend
+# Build or upgrade the ZisK backend
 
-Read first: the backend's `prover/<name>/README.md`, `docs/SPEC.md` § 4, and ERC-8551's [adapter guide](https://github.com/ethereum/erc-8551/blob/main/docs/EXTENDING_PROOF_SYSTEMS.md), which holds the full requirements. Read the vendor's code at the tag you pin. Do not rely on memory of its API.
+Read first: `prover/zisk/README.md`, `docs/SPEC.md` § 4, and ERC-8551's [adapter guide](https://github.com/ethereum/erc-8551/blob/main/docs/EXTENDING_PROOF_SYSTEMS.md), which holds the full requirements. Read ZisK's code at the tag you pin. Do not rely on memory of its API.
 
 ## 1. Guest
 
-- Run the pinned FlashProve commit, the same one as the other backend. Do not re-implement a check it already makes.
+- Run the pinned FlashProve commit. Do not re-implement a check it already makes.
 - Commit exactly 32 bytes: `judge_claim::Claim::digest`. Take `context` as an input.
-- Any refusal must end in a run that cannot be proved. Test it: in some zkVMs an ordinary exit still gives a valid proof.
-- Emulator or execute mode can skip checks, such as verifying inner proofs. List what it skips.
+- Any refusal must end in a run that cannot be proved. Test it: do not assume that a non-zero exit stops a proof.
+- The emulator can skip checks, such as verifying inner proofs. List what it skips.
 - If a stage is split, each piece commits its start and end state, and the last guest checks that they chain and belong to one call.
 - Build reproducibly. Record the program key, the binary's SHA-256 and the build command.
 
@@ -43,7 +43,7 @@ For each check in the adapter, remove it and confirm that a test fails.
 - Write the soundness descriptor to `deployments/<chainId>.json`, in ERC-8551's format: versions, keys, trusted setup, audits, stated soundness.
 - Record steps, time, memory, cost and gas with the `record-measurement` skill.
 
-**Gate:** both backends accept the same digest, each with its own proof.
+**Gate:** the deployed verifier accepts a real proof of this project's claim and refuses the same proof for another claim.
 
 ## Report
 

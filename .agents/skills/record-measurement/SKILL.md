@@ -15,6 +15,6 @@ description: Record, check or quote a performance, cost, gas or size number. Use
    - what the number leaves out, such as setup, queueing, calldata or base gas.
 3. **For gas, name the scope:** a whole transaction or one call, on which network or fork block, with which compiler settings.
 4. **For cost, separate price from work.** Give the resource used and the price paid, with its date.
-5. **Compare like with like.** Same FlashProve commit, same request, same machine where possible. Never put SP1 cycles beside ZisK steps as a comparison.
+5. **Compare like with like.** Same FlashProve commit, same request, same machine where possible. Step counts from two ZisK versions are not comparable without saying so.
 6. **Keep the bad runs.** A failed or slow run is a row too.
 7. **Before it goes public:** the status is Measured or Cited, the conditions sit next to the number, and whoever measured it agrees.
