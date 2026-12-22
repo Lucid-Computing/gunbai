@@ -1,0 +1,2 @@
+erc-8551/=lib/erc-8551/src/
+forge-std/=lib/forge-std/src/

@@ -1,0 +1,14 @@
+[package]
+name = "judge-claim"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+description = "The ERC-8551 claim digest of a market verdict, shared by every guest"
+
+[dependencies]
+tiny-keccak = { version = "2", features = ["keccak"] }
+
+[dev-dependencies]
+hex = "0.4"
+serde_json = "1"
