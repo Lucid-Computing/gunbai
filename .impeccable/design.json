@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T13:04:52Z",
+  "title": "Design System: Gunbai",
+  "extensions": {
+    "colorMeta": {
+      "shu": {
+        "role": "primary",
+        "displayName": "Shu",
+        "canonical": "#f0321e",
+        "tonalRamp": [
+          "oklch(15% 0.102 30)",
+          "oklch(26% 0.159 30)",
+          "oklch(38% 0.204 30)",
+          "oklch(49% 0.227 30)",
+          "oklch(61% 0.215 30)",
+          "oklch(72% 0.159 30)",
+          "oklch(84% 0.091 30)",
+          "oklch(95% 0.041 30)"
+        ]
+      },
+      "shu-deep": {
+        "role": "primary",
+        "displayName": "Shu Deep",
+        "canonical": "#cf2413",
+        "tonalRamp": [
+          "oklch(15% 0.093 30)",
+          "oklch(26% 0.145 30)",
+          "oklch(38% 0.186 30)",
+          "oklch(49% 0.207 30)",
+          "oklch(61% 0.196 30)",
+          "oklch(72% 0.145 30)",
+          "oklch(84% 0.083 30)",
+          "oklch(95% 0.037 30)"
+        ]
+      },
+      "nando": {
+        "role": "primary",
+        "displayName": "Nando",
+        "canonical": "#00a88f",
+        "tonalRamp": [
+          "oklch(15% 0.055 177)",
+          "oklch(26% 0.085 177)",
+          "oklch(38% 0.109 177)",
+          "oklch(49% 0.121 177)",
+          "oklch(61% 0.115 177)",
+          "oklch(72% 0.085 177)",
+          "oklch(84% 0.049 177)",
+          "oklch(95% 0.022 177)"
+        ]
+      },
+      "nando-deep": {
+        "role": "primary",
+        "displayName": "Nando Deep",
+        "canonical": "#008f7b",
+        "tonalRamp": [
+          "oklch(15% 0.048 178)",
+          "oklch(26% 0.075 178)",
+          "oklch(38% 0.096 178)",
+          "oklch(49% 0.107 178)",
+          "oklch(61% 0.102 178)",
+          "oklch(72% 0.075 178)",
+          "oklch(84% 0.043 178)",
+          "oklch(95% 0.019 178)"
+        ]
+      },
+      "momo": {
+        "role": "secondary",
+        "displayName": "Momo",
+        "canonical": "#ff5fa2",
+        "tonalRamp": [
+          "oklch(15% 0.091 358)",
+          "oklch(26% 0.142 358)",
+          "oklch(38% 0.183 358)",
+          "oklch(49% 0.203 358)",
+          "oklch(61% 0.193 358)",
+          "oklch(72% 0.142 358)",
+          "oklch(84% 0.081 358)",
+          "oklch(95% 0.037 358)"
+        ]
+      },
+      "yamabuki": {
+        "role": "tertiary",
+        "displayName": "Yamabuki",
+        "canonical": "#ffc21a",
+        "tonalRamp": [
+          "oklch(15% 0.076 85)",
+          "oklch(26% 0.119 85)",
+          "oklch(38% 0.152 85)",
+          "oklch(49% 0.169 85)",
+          "oklch(61% 0.161 85)",
+          "oklch(72% 0.119 85)",
+          "oklch(84% 0.068 85)",
+          "oklch(95% 0.030 85)"
+        ]
+      },
+      "ai": {
+        "role": "neutral",
+        "displayName": "Ai",
+        "canonical": "#1b1550",
+        "tonalRamp": [
+          "oklch(15% 0.046 280)",
+          "oklch(26% 0.072 280)",
+          "oklch(38% 0.093 280)",
+          "oklch(49% 0.103 280)",
+          "oklch(61% 0.098 280)",
+          "oklch(72% 0.072 280)",
+          "oklch(84% 0.041 280)",
+          "oklch(95% 0.019 280)"
+        ]
+      },
+      "ai-deep": {
+        "role": "neutral",
+        "displayName": "Ai Deep",
+        "canonical": "#120d3a",
+        "tonalRamp": [
+          "oklch(15% 0.037 281)",
+          "oklch(26% 0.058 281)",
+          "oklch(38% 0.075 281)",
+          "oklch(49% 0.083 281)",
+          "oklch(61% 0.079 281)",
+          "oklch(72% 0.058 281)",
+          "oklch(84% 0.033 281)",
+          "oklch(95% 0.015 281)"
+        ]
+      },
+      "ai-lift": {
+        "role": "neutral",
+        "displayName": "Ai Lift",
+        "canonical": "#2b2370",
+        "tonalRamp": [
+          "oklch(15% 0.057 281)",
+          "oklch(26% 0.089 281)",
+          "oklch(38% 0.115 281)",
+          "oklch(49% 0.127 281)",
+          "oklch(61% 0.121 281)",
+          "oklch(72% 0.089 281)",
+          "oklch(84% 0.051 281)",
+          "oklch(95% 0.023 281)"
+        ]
+      },
+      "washi": {
+        "role": "neutral",
+        "displayName": "Washi",
+        "canonical": "#d6cef7",
+        "tonalRamp": [
+          "oklch(15% 0.026 294)",
+          "oklch(26% 0.040 294)",
+          "oklch(38% 0.051 294)",
+          "oklch(49% 0.057 294)",
+          "oklch(61% 0.054 294)",
+          "oklch(72% 0.040 294)",
+          "oklch(84% 0.023 294)",
+          "oklch(95% 0.010 294)"
+        ]
+      },
+      "washi-high": {
+        "role": "neutral",
+        "displayName": "Washi High",
+        "canonical": "#ebe6ff",
+        "tonalRamp": [
+          "oklch(15% 0.015 295)",
+          "oklch(26% 0.024 295)",
+          "oklch(38% 0.031 295)",
+          "oklch(49% 0.034 295)",
+          "oklch(61% 0.032 295)",
+          "oklch(72% 0.024 295)",
+          "oklch(84% 0.014 295)",
+          "oklch(95% 0.006 295)"
+        ]
+      },
+      "washi-low": {
+        "role": "neutral",
+        "displayName": "Washi Low",
+        "canonical": "#b9aeea",
+        "tonalRamp": [
+          "oklch(15% 0.038 293)",
+          "oklch(26% 0.060 293)",
+          "oklch(38% 0.077 293)",
+          "oklch(49% 0.085 293)",
+          "oklch(61% 0.081 293)",
+          "oklch(72% 0.060 293)",
+          "oklch(84% 0.034 293)",
+          "oklch(95% 0.015 293)"
+        ]
+      },
+      "washi-dark": {
+        "role": "neutral",
+        "displayName": "Washi Dark",
+        "canonical": "#8579bd",
+        "tonalRamp": [
+          "oklch(15% 0.046 291)",
+          "oklch(26% 0.071 291)",
+          "oklch(38% 0.092 291)",
+          "oklch(49% 0.102 291)",
+          "oklch(61% 0.097 291)",
+          "oklch(72% 0.071 291)",
+          "oklch(84% 0.041 291)",
+          "oklch(95% 0.018 291)"
+        ]
+      },
+      "sumi": {
+        "role": "neutral",
+        "displayName": "Sumi",
+        "canonical": "#0d0726",
+        "tonalRamp": [
+          "oklch(15% 0.028 287)",
+          "oklch(26% 0.043 287)",
+          "oklch(38% 0.055 287)",
+          "oklch(49% 0.061 287)",
+          "oklch(61% 0.058 287)",
+          "oklch(72% 0.043 287)",
+          "oklch(84% 0.025 287)",
+          "oklch(95% 0.011 287)"
+        ]
+      },
+      "sumi-soft": {
+        "role": "neutral",
+        "displayName": "Sumi Soft",
+        "canonical": "#40366f",
+        "tonalRamp": [
+          "oklch(15% 0.043 289)",
+          "oklch(26% 0.066 289)",
+          "oklch(38% 0.085 289)",
+          "oklch(49% 0.095 289)",
+          "oklch(61% 0.090 289)",
+          "oklch(72% 0.066 289)",
+          "oklch(84% 0.038 289)",
+          "oklch(95% 0.017 289)"
+        ]
+      },
+      "lit-paper": {
+        "role": "tertiary",
+        "displayName": "Lit Paper",
+        "canonical": "#fff3b8",
+        "tonalRamp": [
+          "oklch(15% 0.034 98)",
+          "oklch(26% 0.053 98)",
+          "oklch(38% 0.069 98)",
+          "oklch(49% 0.076 98)",
+          "oklch(61% 0.072 98)",
+          "oklch(72% 0.053 98)",
+          "oklch(84% 0.031 98)",
+          "oklch(95% 0.014 98)"
+        ]
+      },
+      "lit-core": {
+        "role": "tertiary",
+        "displayName": "Lit Core",
+        "canonical": "#fff6c9",
+        "tonalRamp": [
+          "oklch(15% 0.026 98)",
+          "oklch(26% 0.041 98)",
+          "oklch(38% 0.053 98)",
+          "oklch(49% 0.059 98)",
+          "oklch(61% 0.056 98)",
+          "oklch(72% 0.041 98)",
+          "oklch(84% 0.024 98)",
+          "oklch(95% 0.011 98)"
+        ]
+      },
+      "lit-gold": {
+        "role": "tertiary",
+        "displayName": "Lit Gold",
+        "canonical": "#ffd23f",
+        "tonalRamp": [
+          "oklch(15% 0.073 91)",
+          "oklch(26% 0.113 91)",
+          "oklch(38% 0.146 91)",
+          "oklch(49% 0.162 91)",
+          "oklch(61% 0.154 91)",
+          "oklch(72% 0.113 91)",
+          "oklch(84% 0.065 91)",
+          "oklch(95% 0.029 91)"
+        ]
+      },
+      "lit-edge": {
+        "role": "tertiary",
+        "displayName": "Lit Edge",
+        "canonical": "#ff9d0a",
+        "tonalRamp": [
+          "oklch(15% 0.077 66)",
+          "oklch(26% 0.120 66)",
+          "oklch(38% 0.154 66)",
+          "oklch(49% 0.172 66)",
+          "oklch(61% 0.163 66)",
+          "oklch(72% 0.120 66)",
+          "oklch(84% 0.069 66)",
+          "oklch(95% 0.031 66)"
+        ]
+      },
+      "glow-east": {
+        "role": "tertiary",
+        "displayName": "Glow East",
+        "canonical": "#ffb347",
+        "tonalRamp": [
+          "oklch(15% 0.067 72)",
+          "oklch(26% 0.104 72)",
+          "oklch(38% 0.134 72)",
+          "oklch(49% 0.149 72)",
+          "oklch(61% 0.141 72)",
+          "oklch(72% 0.104 72)",
+          "oklch(84% 0.059 72)",
+          "oklch(95% 0.027 72)"
+        ]
+      },
+      "glow-west": {
+        "role": "tertiary",
+        "displayName": "Glow West",
+        "canonical": "#8ff5cf",
+        "tonalRamp": [
+          "oklch(15% 0.050 168)",
+          "oklch(26% 0.077 168)",
+          "oklch(38% 0.099 168)",
+          "oklch(49% 0.110 168)",
+          "oklch(61% 0.105 168)",
+          "oklch(72% 0.077 168)",
+          "oklch(84% 0.044 168)",
+          "oklch(95% 0.020 168)"
+        ]
+      },
+      "frog": {
+        "role": "cast",
+        "displayName": "Frog",
+        "canonical": "#a5cf98",
+        "tonalRamp": [
+          "oklch(15% 0.039 138)",
+          "oklch(26% 0.061 138)",
+          "oklch(38% 0.079 138)",
+          "oklch(49% 0.088 138)",
+          "oklch(61% 0.083 138)",
+          "oklch(72% 0.061 138)",
+          "oklch(84% 0.035 138)",
+          "oklch(95% 0.016 138)"
+        ]
+      },
+      "frog-back": {
+        "role": "cast",
+        "displayName": "Frog Back",
+        "canonical": "#2c8a4e",
+        "tonalRamp": [
+          "oklch(15% 0.057 152)",
+          "oklch(26% 0.089 152)",
+          "oklch(38% 0.114 152)",
+          "oklch(49% 0.127 152)",
+          "oklch(61% 0.121 152)",
+          "oklch(72% 0.089 152)",
+          "oklch(84% 0.051 152)",
+          "oklch(95% 0.023 152)"
+        ]
+      },
+      "frog-lit": {
+        "role": "tertiary",
+        "displayName": "Frog Lit",
+        "canonical": "#dcf65a",
+        "tonalRamp": [
+          "oklch(15% 0.081 118)",
+          "oklch(26% 0.126 118)",
+          "oklch(38% 0.161 118)",
+          "oklch(49% 0.179 118)",
+          "oklch(61% 0.170 118)",
+          "oklch(72% 0.126 118)",
+          "oklch(84% 0.072 118)",
+          "oklch(95% 0.032 118)"
+        ]
+      },
+      "frog-back-lit": {
+        "role": "tertiary",
+        "displayName": "Frog Back Lit",
+        "canonical": "#58bd33",
+        "tonalRamp": [
+          "oklch(15% 0.088 139)",
+          "oklch(26% 0.138 139)",
+          "oklch(38% 0.177 139)",
+          "oklch(49% 0.197 139)",
+          "oklch(61% 0.187 139)",
+          "oklch(72% 0.138 139)",
+          "oklch(84% 0.079 139)",
+          "oklch(95% 0.035 139)"
+        ]
+      },
+      "cloth-lit": {
+        "role": "tertiary",
+        "displayName": "Cloth Lit",
+        "canonical": "#6a3fe0",
+        "tonalRamp": [
+          "oklch(15% 0.102 288)",
+          "oklch(26% 0.159 288)",
+          "oklch(38% 0.205 288)",
+          "oklch(49% 0.228 288)",
+          "oklch(61% 0.216 288)",
+          "oklch(72% 0.159 288)",
+          "oklch(84% 0.091 288)",
+          "oklch(95% 0.041 288)"
+        ]
+      },
+      "fuji": {
+        "role": "cast",
+        "displayName": "Tanuki",
+        "canonical": "#c98fc0",
+        "tonalRamp": [
+          "oklch(15% 0.043 332)",
+          "oklch(26% 0.067 332)",
+          "oklch(38% 0.086 332)",
+          "oklch(49% 0.096 332)",
+          "oklch(61% 0.091 332)",
+          "oklch(72% 0.067 332)",
+          "oklch(84% 0.038 332)",
+          "oklch(95% 0.017 332)"
+        ]
+      },
+      "murasaki": {
+        "role": "cast",
+        "displayName": "Tanuki's ears",
+        "canonical": "#8a5a8f",
+        "tonalRamp": [
+          "oklch(15% 0.044 323)",
+          "oklch(26% 0.069 323)",
+          "oklch(38% 0.088 323)",
+          "oklch(49% 0.098 323)",
+          "oklch(61% 0.093 323)",
+          "oklch(72% 0.069 323)",
+          "oklch(84% 0.039 323)",
+          "oklch(95% 0.018 323)"
+        ]
+      },
+      "wakaba": {
+        "role": "cast",
+        "displayName": "Leaf",
+        "canonical": "#b9e534",
+        "tonalRamp": [
+          "oklch(15% 0.088 123)",
+          "oklch(26% 0.138 123)",
+          "oklch(38% 0.177 123)",
+          "oklch(49% 0.196 123)",
+          "oklch(61% 0.187 123)",
+          "oklch(72% 0.138 123)",
+          "oklch(84% 0.079 123)",
+          "oklch(95% 0.035 123)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The question above the stage."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel headings."
+      },
+      "odds": {
+        "displayName": "Odds",
+        "purpose": "The share under each side."
+      },
+      "odds-row": {
+        "displayName": "Row odds",
+        "purpose": "The share inside an odds bar."
+      },
+      "row-title": {
+        "displayName": "Row title",
+        "purpose": "The question in the list."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, up to 42rem wide."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons, navigation, filters and field labels."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Phase and demo tags."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Shortened hashes in the checks."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tag-outline",
+        "value": "inset 0 0 0 2px #1b1550",
+        "purpose": "A flat outline inside a phase tag. The system has no drop shadows."
+      }
+    ],
+    "motion": [
+      {
+        "name": "swing",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Default easing for the seam, the figures and button presses."
+      },
+      {
+        "name": "fan-turn",
+        "value": "900ms cubic-bezier(0.3, 1.5, 0.5, 1)",
+        "purpose": "The fan turns, and overshoots a little."
+      },
+      {
+        "name": "tassel",
+        "value": "1200ms cubic-bezier(0.3, 1.9, 0.5, 1)",
+        "purpose": "The tassel hangs plumb and settles after the fan."
+      },
+      {
+        "name": "windup",
+        "value": "1100ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "The fan draws back before it points. Off at 44rem and below."
+      },
+      {
+        "name": "refuse",
+        "value": "520ms ease-out",
+        "purpose": "The fan shakes once after a refused check."
+      },
+      {
+        "name": "panel-light",
+        "value": "320ms ease-out",
+        "purpose": "One fan panel lights."
+      },
+      {
+        "name": "check-step",
+        "value": "460ms",
+        "purpose": "The time between checks in the demo."
+      },
+      {
+        "name": "glow",
+        "value": "900ms ease-out",
+        "purpose": "The flood of light behind the winner."
+      },
+      {
+        "name": "control",
+        "value": "160ms",
+        "purpose": "Colour changes on buttons and rows."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "medium",
+        "value": "64rem"
+      },
+      {
+        "name": "small",
+        "value": "44rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action under the fan, on Ai.",
+      "html": "<div class=\"ds-night\"><button class=\"ds-primary\">Submit the proof</button></div>",
+      "css": ".ds-night { padding: 1.25rem; background: var(--ai); } .ds-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; padding: 0.5rem 1.25rem; border: 2px solid var(--washi-high); border-radius: 0.625rem; background: var(--washi-high); color: var(--sumi); font: 700 1rem/1.55 'Zen Kaku Gothic New', sans-serif; cursor: pointer; transition: background 160ms, color 160ms, transform 160ms var(--swing); } .ds-primary:hover:not(:disabled) { background: var(--washi-low); border-color: var(--washi-low); } .ds-primary:active:not(:disabled) { transform: scale(0.97); } .ds-primary:focus-visible { outline: 3px solid var(--momo); outline-offset: 3px; } .ds-primary:disabled { opacity: 0.55; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-primary { transition: none; } }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "The second action, on Ai.",
+      "html": "<div class=\"ds-night\"><button class=\"ds-outline\">Try to cheat it</button></div>",
+      "css": ".ds-night { padding: 1.25rem; background: var(--ai); } .ds-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; padding: 0.5rem 1.25rem; border: 2px solid var(--washi); border-radius: 0.625rem; background: transparent; color: var(--washi-high); font: 700 1rem/1.55 'Zen Kaku Gothic New', sans-serif; cursor: pointer; transition: background 160ms, color 160ms, transform 160ms var(--swing); } .ds-outline:hover:not(:disabled) { background: #2b2370; } .ds-outline:active:not(:disabled) { transform: scale(0.97); } .ds-outline:focus-visible { outline: 3px solid var(--momo); outline-offset: 3px; } .ds-outline:disabled { opacity: 0.55; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-outline { transition: none; } }"
+    },
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "The main action on paper.",
+      "html": "<button class=\"ds-solid\">Back NO with 200</button>",
+      "css": ".ds-solid { display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; padding: 0.5rem 1.25rem; border: 2px solid var(--ai); border-radius: 0.625rem; background: var(--ai); color: var(--washi-high); font: 700 1rem/1.55 'Zen Kaku Gothic New', sans-serif; cursor: pointer; transition: background 160ms, color 160ms, transform 160ms var(--swing); } .ds-solid:hover:not(:disabled) { background: #2b2370; } .ds-solid:active:not(:disabled) { transform: scale(0.97); } .ds-solid:focus-visible { outline: 3px solid var(--ai); outline-offset: 3px; } .ds-solid:disabled { opacity: 0.55; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-solid { transition: none; } }"
+    },
+    {
+      "name": "Side Button",
+      "kind": "button",
+      "refersTo": "button-on-dye",
+      "description": "Picks a side while a bout is open.",
+      "html": "<div class=\"ds-dye\"><button class=\"ds-side\" aria-pressed=\"false\">Pick YES</button> <button class=\"ds-side\" aria-pressed=\"true\">YES picked</button></div>",
+      "css": ".ds-dye { padding: 1.25rem; background: var(--shu); } .ds-side { display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; padding: 0.5rem 1.25rem; border: 2px solid var(--sumi); border-radius: 0.625rem; background: var(--sumi); color: var(--washi-high); font: 700 1rem/1.55 'Zen Kaku Gothic New', sans-serif; cursor: pointer; transition: background 160ms, color 160ms, transform 160ms var(--swing); } .ds-side:hover:not(:disabled) { background: var(--ai); } .ds-side:active:not(:disabled) { transform: scale(0.97); } .ds-side:disabled { opacity: 0.55; cursor: not-allowed; } .ds-side[aria-pressed='true'], .ds-side[aria-pressed='true']:hover:not(:disabled) { background: var(--washi-high); color: var(--sumi); } @media (prefers-reduced-motion: reduce) { .ds-side { transition: none; } }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Bold links on the night ground. The current page is a paper tab.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#/\" aria-current=\"page\">Bouts</a><a href=\"#/brand\">Brand kit</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 0.25rem; padding: 0.625rem 2rem; background: var(--ai); } .ds-nav a { padding: 0.5rem 0.875rem; border-radius: 0.5rem; color: var(--washi-high); font: 700 1rem/1.55 'Zen Kaku Gothic New', sans-serif; text-decoration: none; } .ds-nav a:hover { background: #2b2370; } .ds-nav a[aria-current] { background: var(--washi); color: var(--sumi); } .ds-nav a:focus-visible { outline: 3px solid var(--momo); outline-offset: 3px; }"
+    },
+    {
+      "name": "Phase Tags",
+      "kind": "chip",
+      "refersTo": "phase-open",
+      "description": "One look for each phase of a bout.",
+      "html": "<div class=\"ds-phases\"><span class=\"ds-phase\">Open</span><span class=\"ds-phase ds-evidence\">Evidence</span><span class=\"ds-phase ds-proving\">Proving</span><span class=\"ds-phase ds-settled\">Settled</span><span class=\"ds-phase ds-refunded\">Refunded</span></div>",
+      "css": ".ds-phases { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 1rem; background: var(--washi); } .ds-phase { padding: 0 0.625rem; border-radius: 0.375rem; font: 700 0.875rem/1.55 'Zen Kaku Gothic New', sans-serif; color: var(--sumi); background: var(--washi-high); box-shadow: inset 0 0 0 2px var(--ai); } .ds-evidence { background: var(--momo); box-shadow: none; } .ds-proving { background: var(--ai); color: var(--washi-high); } .ds-settled { background: var(--yamabuki); box-shadow: none; } .ds-refunded { background: none; box-shadow: inset 0 0 0 2px var(--sumi-soft); }"
+    },
+    {
+      "name": "Stake Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "A bordered paper field. An invalid value turns the ground pink.",
+      "html": "<label class=\"ds-field\">Stake, in test tokens<input inputmode=\"numeric\" value=\"50\"></label>",
+      "css": ".ds-field { display: grid; gap: 0.75rem; font: 700 1rem/1.55 'Zen Kaku Gothic New', sans-serif; color: var(--sumi); } .ds-field input { min-height: 2.75rem; padding: 0.25rem 0.75rem; border: 2px solid var(--sumi); border-radius: 0.5rem; background: var(--washi-high); color: var(--sumi); font: inherit; font-size: 1.25rem; caret-color: var(--shu); } .ds-field input:focus-visible { outline: 3px solid var(--ai); outline-offset: 3px; } .ds-field input[aria-invalid='true'] { background: var(--momo); }"
+    },
+    {
+      "name": "Stake Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Raised paper with no border and no shadow.",
+      "html": "<div class=\"ds-panel\"><h2>No stake here</h2><p>You did not back a side in this bout.</p></div>",
+      "css": ".ds-panel { display: grid; gap: 0.75rem; padding: 1.5rem; border-radius: 1rem; background: var(--washi-high); color: var(--sumi); font: 500 1rem/1.55 'Zen Kaku Gothic New', sans-serif; } .ds-panel h2 { margin: 0; font: 400 1.25rem/1.2 var(--display); } .ds-panel p { margin: 0; }"
+    },
+    {
+      "name": "Odds Bar",
+      "kind": "custom",
+      "refersTo": "odds-bar",
+      "description": "Both sides on one bar. The fan leans with the odds, and is lit and points only once settled.",
+      "html": "<div class=\"ds-bars\"><div class=\"ds-odds\" role=\"img\" aria-label=\"YES 62%, NO 38%\"><span class=\"ds-yes\">62%</span><span class=\"ds-no\">38%</span><svg class=\"ds-fan\" style=\"--a:-6deg\" viewBox=\"0 0 200 360\" aria-hidden=\"true\"><path d=\"M88 230H112V340Q100 356 88 340Z\"/><path d=\"M92 14C44 8 12 38 14 80C15 104 26 120 42 130C20 140 5 162 8 192C12 230 48 250 92 252Z\"/><path d=\"M108 14C156 8 188 38 186 80C185 104 174 120 158 130C180 140 195 162 192 192C188 230 152 250 108 252Z\"/></svg></div><div class=\"ds-odds\" role=\"img\" aria-label=\"NO won\"><span class=\"ds-no ds-won\">NO</span><svg class=\"ds-fan ds-lit\" style=\"--a:72deg\" viewBox=\"0 0 200 360\" aria-hidden=\"true\"><path d=\"M88 230H112V340Q100 356 88 340Z\"/><path d=\"M92 14C44 8 12 38 14 80C15 104 26 120 42 130C20 140 5 162 8 192C12 230 48 250 92 252Z\"/><path d=\"M108 14C156 8 188 38 186 80C185 104 174 120 158 130C180 140 195 162 192 192C188 230 152 250 108 252Z\"/></svg></div></div>",
+      "css": ".ds-bars { display: grid; gap: 1.5rem; max-width: 22rem; padding: 1.75rem 1rem 1rem; background: var(--washi); } .ds-odds { position: relative; display: flex; height: 2.75rem; font: 400 1.125rem/1 var(--display); font-feature-settings: 'tnum'; color: var(--sumi); } .ds-odds > span { display: flex; align-items: center; padding: 0 0.875rem; } .ds-yes { width: 62%; box-sizing: border-box; background: var(--shu); border-radius: 0.625rem 0 0 0.625rem; } .ds-no { flex: 1; justify-content: flex-end; background: var(--nando); border-radius: 0 0.625rem 0.625rem 0; } .ds-no.ds-won { border-radius: 0.625rem; } .ds-fan { position: absolute; left: 62%; bottom: -0.25rem; height: 4rem; overflow: visible; translate: -50% 0; transform: rotate(var(--a)); transform-origin: 50% 94%; fill: var(--washi-high); stroke: var(--sumi); stroke-width: 14; stroke-linejoin: round; paint-order: stroke; } .ds-lit { left: 50%; bottom: 0.25rem; fill: var(--yamabuki); }"
+    },
+    {
+      "name": "Check Lamps",
+      "kind": "custom",
+      "refersTo": "lamp",
+      "description": "Waiting, passed and refused. Yellow only for a passed check.",
+      "html": "<div class=\"ds-lamps\"><span class=\"ds-lamp\" role=\"img\" aria-label=\"Check 1 passed\" data-state=\"passed\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\"><path d=\"M4 13L10 19L20 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span class=\"ds-lamp\" role=\"img\" aria-label=\"Check 2 refused\" data-state=\"refused\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\"><path d=\"M6 6L18 18M18 6L6 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span class=\"ds-lamp\" role=\"img\" aria-label=\"Check 3 waiting\">3</span></div>",
+      "css": ".ds-lamps { display: flex; gap: 1rem; padding: 1rem; background: var(--washi); } .ds-lamp { box-sizing: border-box; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 3px solid var(--sumi); border-radius: 50%; background: var(--washi-high); color: var(--sumi); font: 400 1.125rem/1 var(--display); transition: background 320ms; } .ds-lamp[data-state='passed'] { background: var(--yamabuki); } .ds-lamp[data-state='refused'] { background: var(--momo); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Unlit Lantern",
+    "overview": "Gunbai looks like a festival float before dark. Paper figures are dyed, inked with a thick contour and set against an indigo night. Nothing glows at rest. When a proof passes, the light comes on from inside, and that is the only thing light means.\n\nEvery market is a sumo bout. East and West face each other across a full-width stage, with a referee's fan on the seam. The fan leans with the odds and points only for a proof. The same picture shrinks to one bar per market in the list, so the stage and the row say the same thing.\n\nThe stage is loud and the page below it is calm. Flat dyes, heavy lettering and original characters fill the ring. Rules, tables and forms sit on plain lavender paper. A refusal and a refund get the same care as a win.\n\nThe tokens live in [app/src/styles.css](app/src/styles.css). The finished marks and figures are in [app/public/brand/](app/public/brand/).",
+    "keyCharacteristics": [
+      "Flat, saturated dyes with Sumi ink on top.",
+      "Yellow is held back until a check passes or a bout settles.",
+      "One moving messenger: the fan.",
+      "Two fixed sides: East, YES, left, vermilion. West, NO, right, teal.",
+      "Heavy display lettering for questions, odds and results. A quiet gothic for all the work.",
+      "Swirl clouds, wax-resist dots and thick contours, all drawn as vectors."
+    ],
+    "rules": [
+      {
+        "name": "The Light Means Verified Rule",
+        "body": "Yellow and glow appear only for a passed check or a settled bout. A brand specimen may show them, because it explains the state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Corners Rule",
+        "body": "East is YES, on the left, in Shu. West is NO, on the right, in Nando. Shu is never an error and Nando is never a success.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pink Objection Rule",
+        "body": "Pink marks what is challenged, refused or only a demo. A refusal is pink, not red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink on Dye Rule",
+        "body": "Text on Shu, Nando, Momo and Yamabuki is Sumi. Text on Ai is Washi.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ring Announcer Rule",
+        "body": "The display face names a question, a side, a number or a heading. It does not set sentences of explanation, buttons or labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Headings, buttons and tags use sentence case. Only the verdicts YES, NO and INVALID are in capitals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "No surface casts a shadow. Raise it with `washi-high`, or outline it with a 2px line.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every fan, lamp and figure unlit until a check passes or a bout settles.",
+      "Do put YES on the left in Shu and NO on the right in Nando, in every bar, form and picture.",
+      "Do set text on dyes in Sumi (`#0d0726`). Pale text on Shu or Nando is too weak to read.",
+      "Do write the state in words beside each colour: the side name, the phase, or the check result.",
+      "Do put \"Demo: not verified by proof\" on a stage that shows a simulated result.",
+      "Do put the limit beside a settled result: it shows which verdict the judge gave, not that it is true.",
+      "Do explain a Japanese word where it first carries meaning, and mark it with its language.",
+      "Do keep a refusal and a refund as fully designed as a win."
+    ],
+    "donts": [
+      "Don't use yellow for highlights, warnings, hover or decoration.",
+      "Don't point the fan at a side to suggest a bet. It may only lean.",
+      "Don't use Shu for errors or Nando for success. Use Momo for a refusal.",
+      "Don't show Tanuki in a bout that is not refunded.",
+      "Don't add drop shadows to surfaces or to the wordmark.",
+      "Don't give the fan an idle animation.",
+      "Don't turn the market list into a grid of cards.",
+      "Don't retype, tilt, outline or recolour the wordmark.",
+      "Don't use rising-sun rays, warriors, imitation brush lettering in Latin script, or stock cherry blossom."
+    ]
+  }
+}
