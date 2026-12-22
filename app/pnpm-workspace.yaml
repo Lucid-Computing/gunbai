@@ -1,0 +1,4 @@
+# Wrangler's dependencies work without their install scripts, so none may run.
+allowBuilds:
+  esbuild: false
+  workerd: false

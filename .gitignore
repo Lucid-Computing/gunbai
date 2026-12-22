@@ -22,6 +22,7 @@ target/
 # Node
 node_modules/
 app/dist/
+app/.wrangler/
 
 # Python, OS
 __pycache__/
