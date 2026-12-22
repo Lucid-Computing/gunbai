@@ -48,7 +48,7 @@ It runs everything CI runs. No ZisK toolchain, GPU, key or RPC endpoint is neede
 | [`contracts/`](contracts/) | Foundry project. Verdict encoding today; the market in M3 | Started |
 | [`prover/claim/`](prover/claim/) | Rust crate the guest uses to compute the claim digest | Working |
 | [`prover/zisk/`](prover/zisk/README.md) | ZisK guest and proving | Not started here; port in progress elsewhere |
-| [`app/`](app/) | React web app and [brand kit](app/public/brand/) | Design demo on made-up markets |
+| [`app/`](app/) | React web app and [brand kit](app/public/brand/) | Design demo on made-up markets, live at [gunbai.win](https://gunbai.win) |
 
 ## Contributing
 
